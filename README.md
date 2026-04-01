@@ -14,3 +14,12 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+## introduce
+영남대학교 컴퓨터공학과 23학번 이준동
+
+## 학번
+22311902
+
+## E-mail
+leejundong8183@naver.com
